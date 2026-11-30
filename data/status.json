@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-11-30T02:46:32+08:00",
+  "attemptedAt": "2026-11-30T16:44:07+08:00",
   "market": "success",
   "failures": [],
   "qualityExclusions": [
@@ -567,7 +567,7 @@
       "impact": "相关区间回放拒算；不影响同日已核验行情"
     }
   ],
-  "finishedAt": "2026-11-30T02:47:38+08:00",
+  "finishedAt": "2026-11-30T16:45:35+08:00",
   "channelCount": 130,
   "historyCount": 150,
   "state": "success"
