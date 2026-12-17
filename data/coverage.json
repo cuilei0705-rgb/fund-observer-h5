@@ -1,33 +1,35 @@
 {
-  "total": 980,
-  "universeCount": 980,
-  "quoteRows": 555,
+  "total": 981,
+  "universeCount": 981,
+  "quoteRows": 556,
   "yieldCount": 553,
   "incomeCount": 553,
-  "missingYieldCount": 427,
+  "missingYieldCount": 428,
   "floatingCount": 8,
-  "quoteDate": "2026-12-16",
-  "fetchedAt": "2026-12-17T14:12:00+08:00",
-  "newCodes": [],
+  "quoteDate": "2026-12-17",
+  "fetchedAt": "2026-12-18T00:43:30+08:00",
+  "newCodes": [
+    "029878"
+  ],
   "notSeenCount": 0,
   "scope": "公开代码总表中货币类别与收益表并集，按份额代码去重；不是监管全量在售名录",
   "completeness": "未与监管名录逐项核对，基金公司及销售渠道覆盖不完整。各份额不等于独立基金；缺失及存续未知均保留。",
   "sources": [
     {
       "url": "https://fund.eastmoney.com/js/fundcode_search.js",
-      "sha256": "6e3cf724733f4ec67aab277e80860095911c25fe46b29b30033ef914c0192fa7"
+      "sha256": "b7fb6811acd7bac6a3446440815d1e7fd8b737777545bc6343b3eeddc03bfabd"
     },
     {
       "url": "https://fund.eastmoney.com/HBJJ_pjsyl.html",
-      "sha256": "60cf424a2e9b94b197653155107a01f4bc48fdd72917200c6110af555c1deab9"
+      "sha256": "7ee148fc3390b5f2ba0e906792c1877cc60168c9466918196d022e72bb041d76"
     }
   ],
-  "latestHeaderDate": "2026-12-16",
+  "latestHeaderDate": "2026-12-17",
   "dateSelectionReason": "使用覆盖充分的最新披露日期列",
-  "minimumBatchCount": 443,
+  "minimumBatchCount": 444,
   "columnCoverage": {
-    "2026-12-16": 553,
-    "2026-12-15": 553
+    "2026-12-17": 553,
+    "2026-12-16": 554
   },
   "latestHeaderCompleteCount": 553
 }
