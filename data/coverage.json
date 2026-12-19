@@ -7,7 +7,7 @@
   "missingYieldCount": 425,
   "floatingCount": 8,
   "quoteDate": "2026-12-18",
-  "fetchedAt": "2026-12-19T13:29:19+08:00",
+  "fetchedAt": "2026-12-19T23:30:38+08:00",
   "newCodes": [],
   "notSeenCount": 0,
   "scope": "公开代码总表中货币类别与收益表并集，按份额代码去重；不是监管全量在售名录",
@@ -19,7 +19,7 @@
     },
     {
       "url": "https://fund.eastmoney.com/HBJJ_pjsyl.html",
-      "sha256": "7529c7f9ae2955a2c5aa698539e497e5d361c1c1b7cf2cb7db1f297a2d2c0b1f"
+      "sha256": "4b3164c40a73ea535270298f008de1e3e2b9c09496b65954546bc2e6fa9f02b5"
     }
   ],
   "latestHeaderDate": "2026-12-18",
