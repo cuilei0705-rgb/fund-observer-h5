@@ -1,13 +1,13 @@
 {
   "total": 981,
   "universeCount": 981,
-  "quoteRows": 558,
-  "yieldCount": 557,
-  "incomeCount": 557,
-  "missingYieldCount": 424,
+  "quoteRows": 559,
+  "yieldCount": 558,
+  "incomeCount": 558,
+  "missingYieldCount": 423,
   "floatingCount": 8,
   "quoteDate": "2026-12-22",
-  "fetchedAt": "2026-12-23T01:36:56+08:00",
+  "fetchedAt": "2026-12-23T14:17:41+08:00",
   "newCodes": [],
   "notSeenCount": 0,
   "scope": "公开代码总表中货币类别与收益表并集，按份额代码去重；不是监管全量在售名录",
@@ -19,15 +19,15 @@
     },
     {
       "url": "https://fund.eastmoney.com/HBJJ_pjsyl.html",
-      "sha256": "9c49b133452206bde67188bcab6acba25833a1d6481fcf44f081564e0ac565bc"
+      "sha256": "56268556837656e79111a7193554ca5a4d9967992b82a44063d3a545f26c02ff"
     }
   ],
   "latestHeaderDate": "2026-12-22",
   "dateSelectionReason": "使用覆盖充分的最新披露日期列",
-  "minimumBatchCount": 446,
+  "minimumBatchCount": 447,
   "columnCoverage": {
-    "2026-12-22": 557,
-    "2026-12-21": 557
+    "2026-12-22": 558,
+    "2026-12-21": 558
   },
-  "latestHeaderCompleteCount": 557
+  "latestHeaderCompleteCount": 558
 }
