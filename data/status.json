@@ -1,33 +1,7 @@
 {
-  "attemptedAt": "2026-12-25T14:32:12+08:00",
+  "attemptedAt": "2026-12-26T01:16:35+08:00",
   "market": "success",
-  "failures": [
-    "取用规则 ordinary：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://help.1234567.com.cn/question_1122.html']' returned non-zero exit status 28.",
-    "渠道 000615：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_000615.html']' returned non-zero exit status 28.",
-    "渠道 001526：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_001526.html']' returned non-zero exit status 28.",
-    "渠道 001992：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_001992.html']' returned non-zero exit status 28.",
-    "渠道 003267：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_003267.html']' returned non-zero exit status 28.",
-    "渠道 003402：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_003402.html']' returned non-zero exit status 28.",
-    "渠道 004120：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004120.html']' returned non-zero exit status 28.",
-    "渠道 004173：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004173.html']' returned non-zero exit status 28.",
-    "渠道 004210：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004210.html']' returned non-zero exit status 28.",
-    "渠道 004286：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004286.html']' returned non-zero exit status 28.",
-    "渠道 004368：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004368.html']' returned non-zero exit status 28.",
-    "渠道 004903：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_004903.html']' returned non-zero exit status 28.",
-    "渠道 005162：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_005162.html']' returned non-zero exit status 28.",
-    "渠道 005202：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_005202.html']' returned non-zero exit status 28.",
-    "渠道 007730：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_007730.html']' returned non-zero exit status 28.",
-    "渠道 007866：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_007866.html']' returned non-zero exit status 28.",
-    "渠道 018608：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_018608.html']' returned non-zero exit status 28.",
-    "渠道 021133：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_021133.html']' returned non-zero exit status 28.",
-    "渠道 022249：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_022249.html']' returned non-zero exit status 28.",
-    "渠道 150998：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_150998.html']' returned non-zero exit status 28.",
-    "渠道 160609：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_160609.html']' returned non-zero exit status 28.",
-    "渠道 288201：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_288201.html']' returned non-zero exit status 28.",
-    "渠道 630112：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_630112.html']' returned non-zero exit status 28.",
-    "渠道 675032：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_675032.html']' returned non-zero exit status 28.",
-    "渠道 675062：Command '['curl', '--fail', '--silent', '--show-error', '--location', '--retry', '1', '--retry-max-time', '35', '--connect-timeout', '8', '--max-time', '15', '--user-agent', 'Mozilla/5.0', '--referer', 'https://fundf10.eastmoney.com/', 'https://fundf10.eastmoney.com/jjfl_675062.html']' returned non-zero exit status 28."
-  ],
+  "failures": [],
   "qualityExclusions": [
     "逐日 000505：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 000559：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
@@ -48,6 +22,7 @@
     "逐日 001937：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 001973：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 001992：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
+    "逐日 002673：本轮已排除 17 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 002912：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 003246：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 003267：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
@@ -101,133 +76,7 @@
     "逐日 583101：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算",
     "逐日 660007：本轮已排除 3 条合并区间或不同口径记录；相关缺日拒算"
   ],
-  "retained": [
-    {
-      "area": "公开取用规则",
-      "code": "ordinary",
-      "fetchedAt": "2026-12-25T01:21:28+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "000615",
-      "fetchedAt": "2026-12-25T01:21:32+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "001526",
-      "fetchedAt": "2026-12-25T01:21:37+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "001992",
-      "fetchedAt": "2026-12-25T01:21:40+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "003267",
-      "fetchedAt": "2026-12-25T01:21:43+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "003402",
-      "fetchedAt": "2026-12-25T01:21:45+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004120",
-      "fetchedAt": "2026-12-25T01:21:49+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004173",
-      "fetchedAt": "2026-12-25T01:21:49+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004210",
-      "fetchedAt": "2026-12-25T01:21:50+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004286",
-      "fetchedAt": "2026-12-25T01:21:51+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004368",
-      "fetchedAt": "2026-12-25T01:21:52+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "004903",
-      "fetchedAt": "2026-12-25T01:21:55+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "005162",
-      "fetchedAt": "2026-12-25T01:21:57+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "005202",
-      "fetchedAt": "2026-12-25T01:21:57+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "007730",
-      "fetchedAt": "2026-12-25T01:21:57+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "007866",
-      "fetchedAt": "2026-12-25T01:21:58+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "018608",
-      "fetchedAt": "2026-12-25T01:22:00+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "021133",
-      "fetchedAt": "2026-12-25T01:22:01+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "022249",
-      "fetchedAt": "2026-12-25T01:22:02+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "150998",
-      "fetchedAt": "2026-12-25T01:22:04+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "160609",
-      "fetchedAt": "2026-12-25T01:22:04+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "288201",
-      "fetchedAt": "2026-12-25T01:22:05+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "630112",
-      "fetchedAt": "2026-12-25T01:22:08+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "675032",
-      "fetchedAt": "2026-12-25T01:22:09+08:00"
-    },
-    {
-      "area": "渠道",
-      "code": "675062",
-      "fetchedAt": "2026-12-25T01:22:09+08:00"
-    }
-  ],
+  "retained": [],
   "missingRecords": [
     {
       "area": "历史近7日",
@@ -394,6 +243,15 @@
     {
       "area": "历史近7日",
       "code": "001992",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "impact": "相关区间回放拒算；不影响同日已核验行情"
+    },
+    {
+      "area": "历史近7日",
+      "code": "002673",
       "dates": [
         "2026-12-19",
         "2026-12-20"
@@ -869,8 +727,8 @@
       "impact": "相关区间回放拒算；不影响同日已核验行情"
     }
   ],
-  "finishedAt": "2026-12-25T14:36:24+08:00",
-  "channelCount": 169,
-  "historyCount": 189,
-  "state": "partial"
+  "finishedAt": "2026-12-26T01:18:37+08:00",
+  "channelCount": 170,
+  "historyCount": 190,
+  "state": "success"
 }
