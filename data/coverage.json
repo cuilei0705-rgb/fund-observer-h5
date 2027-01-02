@@ -7,15 +7,8 @@
   "missingYieldCount": 678,
   "floatingCount": 8,
   "quoteDate": "2026-12-31",
-  "fetchedAt": "2027-01-02T14:49:35+08:00",
-  "newCodes": [
-    "033854",
-    "033979",
-    "033980",
-    "034007",
-    "034095",
-    "034099"
-  ],
+  "fetchedAt": "2027-01-03T00:57:54+08:00",
+  "newCodes": [],
   "notSeenCount": 0,
   "scope": "公开代码总表中货币类别与收益表并集，按份额代码去重；不是监管全量在售名录",
   "completeness": "未与监管名录逐项核对，基金公司及销售渠道覆盖不完整。各份额不等于独立基金；缺失及存续未知均保留。",
@@ -26,7 +19,7 @@
     },
     {
       "url": "https://fund.eastmoney.com/HBJJ_pjsyl.html",
-      "sha256": "7467fc91d7eb9bd0611373df420d088854d206d16ec62f39939bd92ffce39b38"
+      "sha256": "a628b9bd9890d09d1cef5bcf1d3d2201cfacab7e8b3d74d726610188ca9cd745"
     }
   ],
   "latestHeaderDate": "2026-12-31",
